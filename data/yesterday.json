@@ -1,69 +1,69 @@
 {
-  "day": "2026年11月27日",
+  "day": "2026年11月28日",
   "total": {
-    "problem": 41,
-    "favorite": 1204,
-    "answered": 6411
+    "problem": 44,
+    "favorite": 922,
+    "answered": 6116
   },
   "count": {
     "favorite": {
-      "problem": 751,
-      "author": 212
+      "problem": 509,
+      "author": 176
     },
     "answered": {
-      "problem": 3794,
-      "author": 437,
-      "solver": 466
+      "problem": 3718,
+      "author": 417,
+      "solver": 435
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 23,
+        "count": 22,
         "names": [
           {
-            "name": "LITS by 鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/share/180865"
+            "name": "美術館 by PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/share/180937"
           }
         ]
       },
       "answered": {
-        "count": 85,
+        "count": 80,
         "names": [
           {
-            "name": "美術館 by youtoon",
-            "url": "https://puzsq.logicpuzzle.app/share/180868"
+            "name": "美術館 by PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/share/180937"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 64,
+        "count": 58,
         "names": [
           {
-            "name": "PinkHoodie",
-            "url": "https://puzsq.logicpuzzle.app/?author=3187"
+            "name": "鷹野リン",
+            "url": "https://puzsq.logicpuzzle.app/?author=584"
           }
         ]
       },
       "answered": {
-        "count": 257,
+        "count": 240,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "鷹野リン",
+            "url": "https://puzsq.logicpuzzle.app/?author=584"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 105,
+        "count": 140,
         "names": [
           {
-            "name": "apiad",
-            "url": "https://puzsq.logicpuzzle.app/?author=498"
+            "name": "葉音",
+            "url": "https://puzsq.logicpuzzle.app/?author=3190"
           }
         ]
       }
