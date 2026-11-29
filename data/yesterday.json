@@ -1,69 +1,69 @@
 {
-  "day": "2026年11月28日",
+  "day": "2026年11月29日",
   "total": {
-    "problem": 44,
-    "favorite": 922,
-    "answered": 6116
+    "problem": 46,
+    "favorite": 984,
+    "answered": 6381
   },
   "count": {
     "favorite": {
-      "problem": 509,
-      "author": 176
+      "problem": 562,
+      "author": 175
     },
     "answered": {
-      "problem": 3718,
-      "author": 417,
-      "solver": 435
+      "problem": 3913,
+      "author": 433,
+      "solver": 429
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 22,
+        "count": 19,
         "names": [
           {
-            "name": "美術館 by PennyLapin",
-            "url": "https://puzsq.logicpuzzle.app/share/180937"
+            "name": "ましゅ by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/180671"
           }
         ]
       },
       "answered": {
-        "count": 80,
+        "count": 76,
         "names": [
           {
-            "name": "美術館 by PennyLapin",
-            "url": "https://puzsq.logicpuzzle.app/share/180937"
+            "name": "美術館 by youtoon",
+            "url": "https://puzsq.logicpuzzle.app/share/181025"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 58,
+        "count": 59,
         "names": [
           {
-            "name": "鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/?author=584"
+            "name": "Mate",
+            "url": "https://puzsq.logicpuzzle.app/?author=3367"
           }
         ]
       },
       "answered": {
-        "count": 240,
+        "count": 343,
         "names": [
           {
-            "name": "鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/?author=584"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 140,
+        "count": 213,
         "names": [
           {
-            "name": "葉音",
-            "url": "https://puzsq.logicpuzzle.app/?author=3190"
+            "name": "marmer",
+            "url": "https://puzsq.logicpuzzle.app/?author=3173"
           }
         ]
       }
