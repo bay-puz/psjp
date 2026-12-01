@@ -1,19 +1,19 @@
 {
-  "day": "2026年11月29日",
+  "day": "2026年11月30日",
   "total": {
-    "problem": 46,
-    "favorite": 984,
-    "answered": 6381
+    "problem": 58,
+    "favorite": 1214,
+    "answered": 5838
   },
   "count": {
     "favorite": {
-      "problem": 562,
-      "author": 175
+      "problem": 795,
+      "author": 215
     },
     "answered": {
-      "problem": 3913,
-      "author": 433,
-      "solver": 429
+      "problem": 3512,
+      "author": 398,
+      "solver": 438
     }
   },
   "top": {
@@ -22,33 +22,37 @@
         "count": 19,
         "names": [
           {
-            "name": "ましゅ by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/180671"
+            "name": "バーンズ by jovi_al",
+            "url": "https://puzsq.logicpuzzle.app/share/181084"
+          },
+          {
+            "name": "ヤジリン by Yu-ri",
+            "url": "https://puzsq.logicpuzzle.app/share/181102"
           }
         ]
       },
       "answered": {
-        "count": 76,
+        "count": 74,
         "names": [
           {
-            "name": "美術館 by youtoon",
-            "url": "https://puzsq.logicpuzzle.app/share/181025"
+            "name": "ましゅ by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/180672"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 59,
+        "count": 104,
         "names": [
           {
-            "name": "Mate",
-            "url": "https://puzsq.logicpuzzle.app/?author=3367"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       },
       "answered": {
-        "count": 343,
+        "count": 419,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +63,11 @@
     },
     "solver": {
       "answered": {
-        "count": 213,
+        "count": 107,
         "names": [
           {
-            "name": "marmer",
-            "url": "https://puzsq.logicpuzzle.app/?author=3173"
+            "name": "Manitary",
+            "url": "https://puzsq.logicpuzzle.app/?author=5687"
           }
         ]
       }
