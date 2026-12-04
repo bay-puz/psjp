@@ -1,49 +1,45 @@
 {
-  "day": "2026年12月3日",
+  "day": "2026年12月4日",
   "total": {
-    "problem": 84,
-    "favorite": 1248,
-    "answered": 6592
+    "problem": 56,
+    "favorite": 1030,
+    "answered": 5783
   },
   "count": {
     "favorite": {
-      "problem": 658,
-      "author": 196
+      "problem": 626,
+      "author": 197
     },
     "answered": {
-      "problem": 3670,
-      "author": 432,
-      "solver": 481
+      "problem": 3220,
+      "author": 413,
+      "solver": 461
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 22,
+        "count": 30,
         "names": [
           {
-            "name": "ノースリー by ぴくちゃ",
-            "url": "https://puzsq.logicpuzzle.app/share/181290"
-          },
-          {
-            "name": "へやわけ by nattien",
-            "url": "https://puzsq.logicpuzzle.app/share/181346"
+            "name": "へやわけ by toofu",
+            "url": "https://puzsq.logicpuzzle.app/share/181366"
           }
         ]
       },
       "answered": {
-        "count": 81,
+        "count": 98,
         "names": [
           {
-            "name": "ヤジリン by シャトー",
-            "url": "https://puzsq.logicpuzzle.app/share/181300"
+            "name": "へやわけ by toofu",
+            "url": "https://puzsq.logicpuzzle.app/share/181366"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 129,
+        "count": 97,
         "names": [
           {
             "name": "anurag",
@@ -52,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 621,
+        "count": 454,
         "names": [
           {
             "name": "anurag",
@@ -63,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 173,
+        "count": 157,
         "names": [
           {
-            "name": "marmer",
-            "url": "https://puzsq.logicpuzzle.app/?author=3173"
+            "name": "puratoku",
+            "url": "https://puzsq.logicpuzzle.app/?author=1383"
           }
         ]
       }
