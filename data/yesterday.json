@@ -1,54 +1,54 @@
 {
-  "day": "2026年12月4日",
+  "day": "2026年12月5日",
   "total": {
-    "problem": 56,
-    "favorite": 1030,
-    "answered": 5783
+    "problem": 79,
+    "favorite": 967,
+    "answered": 5710
   },
   "count": {
     "favorite": {
-      "problem": 626,
-      "author": 197
+      "problem": 643,
+      "author": 189
     },
     "answered": {
-      "problem": 3220,
-      "author": 413,
-      "solver": 461
+      "problem": 3405,
+      "author": 410,
+      "solver": 417
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 30,
+        "count": 26,
         "names": [
           {
-            "name": "へやわけ by toofu",
-            "url": "https://puzsq.logicpuzzle.app/share/181366"
+            "name": "ファイブセルズ by はっちゅ",
+            "url": "https://puzsq.logicpuzzle.app/share/181418"
           }
         ]
       },
       "answered": {
-        "count": 98,
+        "count": 65,
         "names": [
           {
-            "name": "へやわけ by toofu",
-            "url": "https://puzsq.logicpuzzle.app/share/181366"
+            "name": "LITS by 鷹野リン",
+            "url": "https://puzsq.logicpuzzle.app/share/181416"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 97,
+        "count": 53,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "はっちゅ",
+            "url": "https://puzsq.logicpuzzle.app/?author=1057"
           }
         ]
       },
       "answered": {
-        "count": 454,
+        "count": 367,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 157,
+        "count": 177,
         "names": [
           {
-            "name": "puratoku",
-            "url": "https://puzsq.logicpuzzle.app/?author=1383"
+            "name": "葉音",
+            "url": "https://puzsq.logicpuzzle.app/?author=3190"
           }
         ]
       }
