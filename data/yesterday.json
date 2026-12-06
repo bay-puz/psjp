@@ -1,65 +1,65 @@
 {
-  "day": "2026年12月5日",
+  "day": "2026年12月6日",
   "total": {
-    "problem": 79,
-    "favorite": 967,
-    "answered": 5710
+    "problem": 144,
+    "favorite": 1441,
+    "answered": 9108
   },
   "count": {
     "favorite": {
-      "problem": 643,
-      "author": 189
+      "problem": 547,
+      "author": 185
     },
     "answered": {
-      "problem": 3405,
-      "author": 410,
-      "solver": 417
+      "problem": 3864,
+      "author": 448,
+      "solver": 439
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 26,
+        "count": 21,
         "names": [
           {
-            "name": "ファイブセルズ by はっちゅ",
-            "url": "https://puzsq.logicpuzzle.app/share/181418"
+            "name": "美術館 by hola",
+            "url": "https://puzsq.logicpuzzle.app/share/181508"
           }
         ]
       },
       "answered": {
-        "count": 65,
+        "count": 75,
         "names": [
           {
-            "name": "LITS by 鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/share/181416"
+            "name": "美術館 by hola",
+            "url": "https://puzsq.logicpuzzle.app/share/181508"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 53,
+        "count": 482,
         "names": [
           {
-            "name": "はっちゅ",
-            "url": "https://puzsq.logicpuzzle.app/?author=1057"
+            "name": "youtoon",
+            "url": "https://puzsq.logicpuzzle.app/?author=5355"
           }
         ]
       },
       "answered": {
-        "count": 367,
+        "count": 2463,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "youtoon",
+            "url": "https://puzsq.logicpuzzle.app/?author=5355"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 177,
+        "count": 468,
         "names": [
           {
             "name": "葉音",
