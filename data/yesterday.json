@@ -1,29 +1,33 @@
 {
-  "day": "2026年12月6日",
+  "day": "2026年12月7日",
   "total": {
-    "problem": 144,
-    "favorite": 1441,
-    "answered": 9108
+    "problem": 61,
+    "favorite": 1285,
+    "answered": 6952
   },
   "count": {
     "favorite": {
-      "problem": 547,
-      "author": 185
+      "problem": 765,
+      "author": 203
     },
     "answered": {
-      "problem": 3864,
-      "author": 448,
-      "solver": 439
+      "problem": 3505,
+      "author": 419,
+      "solver": 445
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 21,
+        "count": 19,
         "names": [
           {
-            "name": "美術館 by hola",
-            "url": "https://puzsq.logicpuzzle.app/share/181508"
+            "name": "ヤジリン by シャトー",
+            "url": "https://puzsq.logicpuzzle.app/share/181567"
+          },
+          {
+            "name": "スターバトル by supernewton",
+            "url": "https://puzsq.logicpuzzle.app/share/181575"
           }
         ]
       },
@@ -31,24 +35,24 @@
         "count": 75,
         "names": [
           {
-            "name": "美術館 by hola",
-            "url": "https://puzsq.logicpuzzle.app/share/181508"
+            "name": "美術館 by anurag",
+            "url": "https://puzsq.logicpuzzle.app/share/181571"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 482,
+        "count": 123,
         "names": [
           {
-            "name": "youtoon",
-            "url": "https://puzsq.logicpuzzle.app/?author=5355"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       },
       "answered": {
-        "count": 2463,
+        "count": 712,
         "names": [
           {
             "name": "youtoon",
@@ -59,11 +63,11 @@
     },
     "solver": {
       "answered": {
-        "count": 468,
+        "count": 121,
         "names": [
           {
-            "name": "葉音",
-            "url": "https://puzsq.logicpuzzle.app/?author=3190"
+            "name": "だくら",
+            "url": "https://puzsq.logicpuzzle.app/?author=5504"
           }
         ]
       }
