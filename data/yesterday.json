@@ -1,49 +1,45 @@
 {
-  "day": "2026年12月7日",
+  "day": "2026年12月8日",
   "total": {
-    "problem": 61,
-    "favorite": 1285,
-    "answered": 6952
+    "problem": 40,
+    "favorite": 1091,
+    "answered": 6137
   },
   "count": {
     "favorite": {
-      "problem": 765,
-      "author": 203
+      "problem": 729,
+      "author": 191
     },
     "answered": {
-      "problem": 3505,
-      "author": 419,
-      "solver": 445
+      "problem": 3666,
+      "author": 408,
+      "solver": 461
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 19,
+        "count": 20,
         "names": [
           {
-            "name": "ヤジリン by シャトー",
-            "url": "https://puzsq.logicpuzzle.app/share/181567"
-          },
-          {
-            "name": "スターバトル by supernewton",
-            "url": "https://puzsq.logicpuzzle.app/share/181575"
+            "name": "美術館 by mrsdot",
+            "url": "https://puzsq.logicpuzzle.app/share/181650"
           }
         ]
       },
       "answered": {
-        "count": 75,
+        "count": 70,
         "names": [
           {
-            "name": "美術館 by anurag",
-            "url": "https://puzsq.logicpuzzle.app/share/181571"
+            "name": "LITS by にんじん",
+            "url": "https://puzsq.logicpuzzle.app/share/181613"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 123,
+        "count": 72,
         "names": [
           {
             "name": "anurag",
@@ -52,22 +48,22 @@
         ]
       },
       "answered": {
-        "count": 712,
+        "count": 499,
         "names": [
           {
-            "name": "youtoon",
-            "url": "https://puzsq.logicpuzzle.app/?author=5355"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 121,
+        "count": 178,
         "names": [
           {
-            "name": "だくら",
-            "url": "https://puzsq.logicpuzzle.app/?author=5504"
+            "name": "edderiofer",
+            "url": "https://puzsq.logicpuzzle.app/?author=268"
           }
         ]
       }
