@@ -1,54 +1,54 @@
 {
-  "day": "2026年12月8日",
+  "day": "2026年12月9日",
   "total": {
-    "problem": 40,
-    "favorite": 1091,
-    "answered": 6137
+    "problem": 58,
+    "favorite": 888,
+    "answered": 6678
   },
   "count": {
     "favorite": {
-      "problem": 729,
-      "author": 191
+      "problem": 614,
+      "author": 199
     },
     "answered": {
-      "problem": 3666,
-      "author": 408,
-      "solver": 461
+      "problem": 4372,
+      "author": 442,
+      "solver": 464
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 20,
+        "count": 17,
         "names": [
           {
-            "name": "美術館 by mrsdot",
-            "url": "https://puzsq.logicpuzzle.app/share/181650"
+            "name": "シンプルループ by 落葉子",
+            "url": "https://puzsq.logicpuzzle.app/share/181683"
           }
         ]
       },
       "answered": {
-        "count": 70,
+        "count": 65,
         "names": [
           {
-            "name": "LITS by にんじん",
-            "url": "https://puzsq.logicpuzzle.app/share/181613"
+            "name": "美術館 by ON NAME",
+            "url": "https://puzsq.logicpuzzle.app/share/181271"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 72,
+        "count": 38,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "chip",
+            "url": "https://puzsq.logicpuzzle.app/?author=1366"
           }
         ]
       },
       "answered": {
-        "count": 499,
+        "count": 438,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 178,
+        "count": 203,
         "names": [
           {
-            "name": "edderiofer",
-            "url": "https://puzsq.logicpuzzle.app/?author=268"
+            "name": "だくら",
+            "url": "https://puzsq.logicpuzzle.app/?author=5504"
           }
         ]
       }
