@@ -1,54 +1,54 @@
 {
-  "day": "2026年12月9日",
+  "day": "2026年12月10日",
   "total": {
-    "problem": 58,
-    "favorite": 888,
-    "answered": 6678
+    "problem": 71,
+    "favorite": 1026,
+    "answered": 5342
   },
   "count": {
     "favorite": {
-      "problem": 614,
+      "problem": 692,
       "author": 199
     },
     "answered": {
-      "problem": 4372,
-      "author": 442,
-      "solver": 464
+      "problem": 3337,
+      "author": 405,
+      "solver": 430
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 17,
+        "count": 18,
         "names": [
           {
-            "name": "シンプルループ by 落葉子",
-            "url": "https://puzsq.logicpuzzle.app/share/181683"
+            "name": "美術館 by ロべ",
+            "url": "https://puzsq.logicpuzzle.app/share/181732"
           }
         ]
       },
       "answered": {
-        "count": 65,
+        "count": 81,
         "names": [
           {
-            "name": "美術館 by ON NAME",
-            "url": "https://puzsq.logicpuzzle.app/share/181271"
+            "name": "美術館 by ロべ",
+            "url": "https://puzsq.logicpuzzle.app/share/181732"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 38,
+        "count": 62,
         "names": [
           {
-            "name": "chip",
-            "url": "https://puzsq.logicpuzzle.app/?author=1366"
+            "name": "Mate",
+            "url": "https://puzsq.logicpuzzle.app/?author=3367"
           }
         ]
       },
       "answered": {
-        "count": 438,
+        "count": 277,
         "names": [
           {
             "name": "anurag",
@@ -59,7 +59,7 @@
     },
     "solver": {
       "answered": {
-        "count": 203,
+        "count": 218,
         "names": [
           {
             "name": "だくら",
