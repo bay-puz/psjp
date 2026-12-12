@@ -1,45 +1,45 @@
 {
-  "day": "2026年12月10日",
+  "day": "2026年12月11日",
   "total": {
-    "problem": 71,
-    "favorite": 1026,
-    "answered": 5342
+    "problem": 65,
+    "favorite": 1086,
+    "answered": 5962
   },
   "count": {
     "favorite": {
-      "problem": 692,
-      "author": 199
+      "problem": 621,
+      "author": 169
     },
     "answered": {
-      "problem": 3337,
-      "author": 405,
-      "solver": 430
+      "problem": 3417,
+      "author": 399,
+      "solver": 429
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 18,
+        "count": 16,
         "names": [
           {
-            "name": "美術館 by ロべ",
-            "url": "https://puzsq.logicpuzzle.app/share/181732"
+            "name": "LIX Loop by 鷹野リン",
+            "url": "https://puzsq.logicpuzzle.app/share/181811"
           }
         ]
       },
       "answered": {
-        "count": 81,
+        "count": 71,
         "names": [
           {
-            "name": "美術館 by ロべ",
-            "url": "https://puzsq.logicpuzzle.app/share/181732"
+            "name": "美術館 by PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/share/181797"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 62,
+        "count": 115,
         "names": [
           {
             "name": "Mate",
@@ -48,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 277,
+        "count": 471,
         "names": [
           {
             "name": "anurag",
@@ -59,7 +59,7 @@
     },
     "solver": {
       "answered": {
-        "count": 218,
+        "count": 184,
         "names": [
           {
             "name": "だくら",
