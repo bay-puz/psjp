@@ -1,54 +1,62 @@
 {
-  "day": "2026年12月11日",
+  "day": "2026年12月12日",
   "total": {
     "problem": 65,
-    "favorite": 1086,
-    "answered": 5962
+    "favorite": 800,
+    "answered": 5675
   },
   "count": {
     "favorite": {
-      "problem": 621,
-      "author": 169
+      "problem": 552,
+      "author": 192
     },
     "answered": {
-      "problem": 3417,
-      "author": 399,
-      "solver": 429
+      "problem": 3476,
+      "author": 398,
+      "solver": 419
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 16,
+        "count": 12,
         "names": [
           {
-            "name": "LIX Loop by 鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/share/181811"
+            "name": "フィルオミノ by Nuujaka",
+            "url": "https://puzsq.logicpuzzle.app/share/181825"
+          },
+          {
+            "name": "LITS by にんじん",
+            "url": "https://puzsq.logicpuzzle.app/share/181824"
+          },
+          {
+            "name": "ヤジリン by chip",
+            "url": "https://puzsq.logicpuzzle.app/share/181846"
           }
         ]
       },
       "answered": {
-        "count": 71,
+        "count": 59,
         "names": [
           {
-            "name": "美術館 by PennyLapin",
-            "url": "https://puzsq.logicpuzzle.app/share/181797"
+            "name": "ぬりかべ by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/180930"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 115,
+        "count": 51,
         "names": [
           {
-            "name": "Mate",
-            "url": "https://puzsq.logicpuzzle.app/?author=3367"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       },
       "answered": {
-        "count": 471,
+        "count": 379,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +67,11 @@
     },
     "solver": {
       "answered": {
-        "count": 184,
+        "count": 263,
         "names": [
           {
-            "name": "だくら",
-            "url": "https://puzsq.logicpuzzle.app/?author=5504"
+            "name": "落葉子",
+            "url": "https://puzsq.logicpuzzle.app/?author=1536"
           }
         ]
       }
