@@ -1,53 +1,45 @@
 {
-  "day": "2026年12月12日",
+  "day": "2026年12月13日",
   "total": {
-    "problem": 65,
-    "favorite": 800,
-    "answered": 5675
+    "problem": 80,
+    "favorite": 937,
+    "answered": 6611
   },
   "count": {
     "favorite": {
-      "problem": 552,
-      "author": 192
+      "problem": 515,
+      "author": 174
     },
     "answered": {
-      "problem": 3476,
-      "author": 398,
-      "solver": 419
+      "problem": 3653,
+      "author": 390,
+      "solver": 447
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 12,
+        "count": 20,
         "names": [
           {
-            "name": "フィルオミノ by Nuujaka",
-            "url": "https://puzsq.logicpuzzle.app/share/181825"
-          },
-          {
-            "name": "LITS by にんじん",
-            "url": "https://puzsq.logicpuzzle.app/share/181824"
-          },
-          {
-            "name": "ヤジリン by chip",
-            "url": "https://puzsq.logicpuzzle.app/share/181846"
+            "name": "スターバトル by うりよしきば",
+            "url": "https://puzsq.logicpuzzle.app/share/181890"
           }
         ]
       },
       "answered": {
-        "count": 59,
+        "count": 84,
         "names": [
           {
-            "name": "ぬりかべ by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/180930"
+            "name": "スターバトル by うりよしきば",
+            "url": "https://puzsq.logicpuzzle.app/share/181890"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 51,
+        "count": 47,
         "names": [
           {
             "name": "anurag",
@@ -56,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 379,
+        "count": 515,
         "names": [
           {
             "name": "anurag",
@@ -67,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 263,
+        "count": 283,
         "names": [
           {
-            "name": "落葉子",
-            "url": "https://puzsq.logicpuzzle.app/?author=1536"
+            "name": "puratoku",
+            "url": "https://puzsq.logicpuzzle.app/?author=1383"
           }
         ]
       }
