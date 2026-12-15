@@ -1,54 +1,54 @@
 {
-  "day": "2026年12月13日",
+  "day": "2026年12月14日",
   "total": {
-    "problem": 80,
-    "favorite": 937,
-    "answered": 6611
+    "problem": 43,
+    "favorite": 1011,
+    "answered": 6449
   },
   "count": {
     "favorite": {
-      "problem": 515,
-      "author": 174
+      "problem": 665,
+      "author": 198
     },
     "answered": {
-      "problem": 3653,
-      "author": 390,
-      "solver": 447
+      "problem": 3832,
+      "author": 424,
+      "solver": 449
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 20,
+        "count": 16,
         "names": [
           {
-            "name": "スターバトル by うりよしきば",
-            "url": "https://puzsq.logicpuzzle.app/share/181890"
+            "name": "ましゅ by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/181124"
           }
         ]
       },
       "answered": {
-        "count": 84,
+        "count": 65,
         "names": [
           {
-            "name": "スターバトル by うりよしきば",
-            "url": "https://puzsq.logicpuzzle.app/share/181890"
+            "name": "ましゅ by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/181124"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 47,
+        "count": 53,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "鷹野リン",
+            "url": "https://puzsq.logicpuzzle.app/?author=584"
           }
         ]
       },
       "answered": {
-        "count": 515,
+        "count": 403,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 283,
+        "count": 158,
         "names": [
           {
-            "name": "puratoku",
-            "url": "https://puzsq.logicpuzzle.app/?author=1383"
+            "name": "Mu5e",
+            "url": "https://puzsq.logicpuzzle.app/?author=6360"
           }
         ]
       }
