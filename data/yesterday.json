@@ -1,45 +1,45 @@
 {
-  "day": "2026年12月14日",
+  "day": "2026年12月15日",
   "total": {
-    "problem": 43,
-    "favorite": 1011,
-    "answered": 6449
+    "problem": 54,
+    "favorite": 889,
+    "answered": 6183
   },
   "count": {
     "favorite": {
-      "problem": 665,
-      "author": 198
+      "problem": 581,
+      "author": 186
     },
     "answered": {
-      "problem": 3832,
-      "author": 424,
-      "solver": 449
+      "problem": 3751,
+      "author": 436,
+      "solver": 471
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 16,
+        "count": 18,
         "names": [
           {
-            "name": "ましゅ by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/181124"
+            "name": "スターバトル by CW-MV",
+            "url": "https://puzsq.logicpuzzle.app/share/181994"
           }
         ]
       },
       "answered": {
-        "count": 65,
+        "count": 88,
         "names": [
           {
-            "name": "ましゅ by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/181124"
+            "name": "スターバトル by CW-MV",
+            "url": "https://puzsq.logicpuzzle.app/share/181994"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 53,
+        "count": 50,
         "names": [
           {
             "name": "鷹野リン",
@@ -48,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 403,
+        "count": 351,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 158,
+        "count": 136,
         "names": [
           {
-            "name": "Mu5e",
-            "url": "https://puzsq.logicpuzzle.app/?author=6360"
+            "name": "marmer",
+            "url": "https://puzsq.logicpuzzle.app/?author=3173"
           }
         ]
       }
