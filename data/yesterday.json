@@ -1,54 +1,62 @@
 {
-  "day": "2026年12月15日",
+  "day": "2026年12月16日",
   "total": {
-    "problem": 54,
-    "favorite": 889,
-    "answered": 6183
+    "problem": 73,
+    "favorite": 906,
+    "answered": 6333
   },
   "count": {
     "favorite": {
-      "problem": 581,
-      "author": 186
+      "problem": 585,
+      "author": 195
     },
     "answered": {
-      "problem": 3751,
-      "author": 436,
-      "solver": 471
+      "problem": 4140,
+      "author": 450,
+      "solver": 450
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 18,
+        "count": 13,
         "names": [
           {
-            "name": "スターバトル by CW-MV",
-            "url": "https://puzsq.logicpuzzle.app/share/181994"
+            "name": "スターバトル by Nuujaka",
+            "url": "https://puzsq.logicpuzzle.app/share/182065"
+          },
+          {
+            "name": "ヤジリン by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/181156"
+          },
+          {
+            "name": "美術館 by PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/share/182006"
           }
         ]
       },
       "answered": {
-        "count": 88,
+        "count": 80,
         "names": [
           {
-            "name": "スターバトル by CW-MV",
-            "url": "https://puzsq.logicpuzzle.app/share/181994"
+            "name": "ヤジリン by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/181156"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 50,
+        "count": 93,
         "names": [
           {
-            "name": "鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/?author=584"
+            "name": "misoka",
+            "url": "https://puzsq.logicpuzzle.app/?author=2492"
           }
         ]
       },
       "answered": {
-        "count": 351,
+        "count": 408,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +67,11 @@
     },
     "solver": {
       "answered": {
-        "count": 136,
+        "count": 322,
         "names": [
           {
-            "name": "marmer",
-            "url": "https://puzsq.logicpuzzle.app/?author=3173"
+            "name": "Mu5e",
+            "url": "https://puzsq.logicpuzzle.app/?author=6360"
           }
         ]
       }
