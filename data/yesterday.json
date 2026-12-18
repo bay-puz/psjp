@@ -1,45 +1,49 @@
 {
-  "day": "2026年12月17日",
+  "day": "2026年12月18日",
   "total": {
-    "problem": 60,
-    "favorite": 1053,
-    "answered": 6569
+    "problem": 67,
+    "favorite": 782,
+    "answered": 5748
   },
   "count": {
     "favorite": {
-      "problem": 769,
-      "author": 218
+      "problem": 465,
+      "author": 165
     },
     "answered": {
-      "problem": 4485,
-      "author": 459,
-      "solver": 463
+      "problem": 3810,
+      "author": 437,
+      "solver": 441
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 20,
+        "count": 26,
         "names": [
           {
-            "name": "LITS by 鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/share/182104"
+            "name": "へやわけ by arsenic",
+            "url": "https://puzsq.logicpuzzle.app/share/182143"
           }
         ]
       },
       "answered": {
-        "count": 70,
+        "count": 62,
         "names": [
           {
-            "name": "スターバトル by hola",
-            "url": "https://puzsq.logicpuzzle.app/share/182120"
+            "name": "へやわけ by arsenic",
+            "url": "https://puzsq.logicpuzzle.app/share/182143"
+          },
+          {
+            "name": "スリザーリンク by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/181628"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 54,
+        "count": 37,
         "names": [
           {
             "name": "鷹野リン",
@@ -48,7 +52,7 @@
         ]
       },
       "answered": {
-        "count": 380,
+        "count": 300,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +63,11 @@
     },
     "solver": {
       "answered": {
-        "count": 279,
+        "count": 266,
         "names": [
           {
-            "name": "落葉子",
-            "url": "https://puzsq.logicpuzzle.app/?author=1536"
+            "name": "STICK",
+            "url": "https://puzsq.logicpuzzle.app/?author=4647"
           }
         ]
       }
