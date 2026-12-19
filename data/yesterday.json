@@ -1,49 +1,45 @@
 {
-  "day": "2026年12月18日",
+  "day": "2026年12月19日",
   "total": {
-    "problem": 67,
-    "favorite": 782,
-    "answered": 5748
+    "problem": 79,
+    "favorite": 929,
+    "answered": 5681
   },
   "count": {
     "favorite": {
-      "problem": 465,
-      "author": 165
+      "problem": 567,
+      "author": 161
     },
     "answered": {
-      "problem": 3810,
-      "author": 437,
-      "solver": 441
+      "problem": 3619,
+      "author": 420,
+      "solver": 422
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 26,
+        "count": 17,
         "names": [
           {
-            "name": "へやわけ by arsenic",
-            "url": "https://puzsq.logicpuzzle.app/share/182143"
+            "name": "美術館 by Xavier Shrier",
+            "url": "https://puzsq.logicpuzzle.app/share/182212"
           }
         ]
       },
       "answered": {
-        "count": 62,
+        "count": 55,
         "names": [
           {
-            "name": "へやわけ by arsenic",
-            "url": "https://puzsq.logicpuzzle.app/share/182143"
-          },
-          {
-            "name": "スリザーリンク by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/181628"
+            "name": "ヤジリン by シャトー",
+            "url": "https://puzsq.logicpuzzle.app/share/182202"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 37,
+        "count": 42,
         "names": [
           {
             "name": "鷹野リン",
@@ -52,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 300,
+        "count": 248,
         "names": [
           {
             "name": "anurag",
@@ -63,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 266,
+        "count": 235,
         "names": [
           {
-            "name": "STICK",
-            "url": "https://puzsq.logicpuzzle.app/?author=4647"
+            "name": "エビ帽子",
+            "url": "https://puzsq.logicpuzzle.app/?author=4292"
           }
         ]
       }
