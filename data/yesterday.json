@@ -1,62 +1,54 @@
 {
-  "day": "2026年12月22日",
+  "day": "2026年12月23日",
   "total": {
-    "problem": 54,
-    "favorite": 827,
-    "answered": 5910
+    "problem": 53,
+    "favorite": 923,
+    "answered": 6234
   },
   "count": {
     "favorite": {
-      "problem": 545,
-      "author": 170
+      "problem": 525,
+      "author": 165
     },
     "answered": {
-      "problem": 3887,
-      "author": 438,
-      "solver": 446
+      "problem": 4065,
+      "author": 437,
+      "solver": 425
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 15,
+        "count": 24,
         "names": [
           {
-            "name": "LITS by 鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/share/182312"
-          },
-          {
-            "name": "スラローム by なすか",
-            "url": "https://puzsq.logicpuzzle.app/share/182315"
+            "name": "ダブルチョコ by ukulele",
+            "url": "https://puzsq.logicpuzzle.app/share/182343"
           }
         ]
       },
       "answered": {
-        "count": 74,
+        "count": 75,
         "names": [
           {
-            "name": "へやわけ by coucou",
-            "url": "https://puzsq.logicpuzzle.app/share/182324"
+            "name": "ヤジリン by Zormac",
+            "url": "https://puzsq.logicpuzzle.app/share/182350"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 37,
+        "count": 67,
         "names": [
           {
-            "name": "Zormac",
-            "url": "https://puzsq.logicpuzzle.app/?author=2327"
-          },
-          {
-            "name": "鷹野リン",
-            "url": "https://puzsq.logicpuzzle.app/?author=584"
+            "name": "ukulele",
+            "url": "https://puzsq.logicpuzzle.app/?author=3865"
           }
         ]
       },
       "answered": {
-        "count": 285,
+        "count": 299,
         "names": [
           {
             "name": "anurag",
@@ -67,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 240,
+        "count": 340,
         "names": [
           {
-            "name": "キノコ",
-            "url": "https://puzsq.logicpuzzle.app/?author=4588"
+            "name": "PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/?author=6244"
           }
         ]
       }
