@@ -1,69 +1,89 @@
 {
-  "day": "2026年12月23日",
+  "day": "2026年12月24日",
   "total": {
-    "problem": 53,
-    "favorite": 923,
-    "answered": 6234
+    "problem": 151,
+    "favorite": 950,
+    "answered": 6915
   },
   "count": {
     "favorite": {
-      "problem": 525,
-      "author": 165
+      "problem": 563,
+      "author": 172
     },
     "answered": {
-      "problem": 4065,
-      "author": 437,
-      "solver": 425
+      "problem": 3984,
+      "author": 448,
+      "solver": 442
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 24,
+        "count": 11,
         "names": [
           {
-            "name": "ダブルチョコ by ukulele",
-            "url": "https://puzsq.logicpuzzle.app/share/182343"
+            "name": "シンプルループ by AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/share/181323"
+          },
+          {
+            "name": "シンプルループ by AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/share/181545"
+          },
+          {
+            "name": "シンプルループ by AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/share/181420"
+          },
+          {
+            "name": "シンプルループ by みんにょこ",
+            "url": "https://puzsq.logicpuzzle.app/share/182443"
+          },
+          {
+            "name": "ヤジリン by なすか",
+            "url": "https://puzsq.logicpuzzle.app/share/182454"
+          },
+          {
+            "name": "シャカシャカ by hola",
+            "url": "https://puzsq.logicpuzzle.app/share/182455"
           }
         ]
       },
       "answered": {
-        "count": 75,
+        "count": 62,
         "names": [
           {
-            "name": "ヤジリン by Zormac",
-            "url": "https://puzsq.logicpuzzle.app/share/182350"
+            "name": "シンプルループ by AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/share/181545"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 67,
+        "count": 237,
         "names": [
           {
-            "name": "ukulele",
-            "url": "https://puzsq.logicpuzzle.app/?author=3865"
+            "name": "AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/?author=4859"
           }
         ]
       },
       "answered": {
-        "count": 299,
+        "count": 1332,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "AlfoFish",
+            "url": "https://puzsq.logicpuzzle.app/?author=4859"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 340,
+        "count": 207,
         "names": [
           {
-            "name": "PennyLapin",
-            "url": "https://puzsq.logicpuzzle.app/?author=6244"
+            "name": "Manitary",
+            "url": "https://puzsq.logicpuzzle.app/?author=5687"
           }
         ]
       }
