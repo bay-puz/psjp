@@ -1,65 +1,45 @@
 {
-  "day": "2026年12月24日",
+  "day": "2026年12月25日",
   "total": {
-    "problem": 151,
-    "favorite": 950,
-    "answered": 6915
+    "problem": 51,
+    "favorite": 906,
+    "answered": 6205
   },
   "count": {
     "favorite": {
-      "problem": 563,
-      "author": 172
+      "problem": 451,
+      "author": 149
     },
     "answered": {
-      "problem": 3984,
-      "author": 448,
-      "solver": 442
+      "problem": 3306,
+      "author": 406,
+      "solver": 453
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 11,
+        "count": 30,
         "names": [
           {
-            "name": "シンプルループ by AlfoFish",
-            "url": "https://puzsq.logicpuzzle.app/share/181323"
-          },
-          {
-            "name": "シンプルループ by AlfoFish",
-            "url": "https://puzsq.logicpuzzle.app/share/181545"
-          },
-          {
-            "name": "シンプルループ by AlfoFish",
-            "url": "https://puzsq.logicpuzzle.app/share/181420"
-          },
-          {
-            "name": "シンプルループ by みんにょこ",
-            "url": "https://puzsq.logicpuzzle.app/share/182443"
-          },
-          {
-            "name": "ヤジリン by なすか",
-            "url": "https://puzsq.logicpuzzle.app/share/182454"
-          },
-          {
-            "name": "シャカシャカ by hola",
-            "url": "https://puzsq.logicpuzzle.app/share/182455"
+            "name": "シンメトリー迷路 by Kuchiwo",
+            "url": "https://puzsq.logicpuzzle.app/share/181163"
           }
         ]
       },
       "answered": {
-        "count": 62,
+        "count": 80,
         "names": [
           {
-            "name": "シンプルループ by AlfoFish",
-            "url": "https://puzsq.logicpuzzle.app/share/181545"
+            "name": "へやわけ by たろさ",
+            "url": "https://puzsq.logicpuzzle.app/share/182465"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 237,
+        "count": 100,
         "names": [
           {
             "name": "AlfoFish",
@@ -68,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 1332,
+        "count": 616,
         "names": [
           {
             "name": "AlfoFish",
@@ -79,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 207,
+        "count": 152,
         "names": [
           {
-            "name": "Manitary",
-            "url": "https://puzsq.logicpuzzle.app/?author=5687"
+            "name": "キノコ",
+            "url": "https://puzsq.logicpuzzle.app/?author=4588"
           }
         ]
       }
