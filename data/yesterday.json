@@ -1,45 +1,45 @@
 {
-  "day": "2026年12月25日",
+  "day": "2026年12月26日",
   "total": {
-    "problem": 51,
-    "favorite": 906,
-    "answered": 6205
+    "problem": 41,
+    "favorite": 1112,
+    "answered": 6629
   },
   "count": {
     "favorite": {
-      "problem": 451,
-      "author": 149
+      "problem": 654,
+      "author": 152
     },
     "answered": {
-      "problem": 3306,
-      "author": 406,
-      "solver": 453
+      "problem": 4115,
+      "author": 411,
+      "solver": 412
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 30,
+        "count": 24,
         "names": [
           {
-            "name": "シンメトリー迷路 by Kuchiwo",
-            "url": "https://puzsq.logicpuzzle.app/share/181163"
+            "name": "へやわけ by coucou",
+            "url": "https://puzsq.logicpuzzle.app/share/182518"
           }
         ]
       },
       "answered": {
-        "count": 80,
+        "count": 82,
         "names": [
           {
-            "name": "へやわけ by たろさ",
-            "url": "https://puzsq.logicpuzzle.app/share/182465"
+            "name": "ましゅ by 蓮乃",
+            "url": "https://puzsq.logicpuzzle.app/share/182277"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 100,
+        "count": 160,
         "names": [
           {
             "name": "AlfoFish",
@@ -48,7 +48,7 @@
         ]
       },
       "answered": {
-        "count": 616,
+        "count": 482,
         "names": [
           {
             "name": "AlfoFish",
@@ -59,7 +59,7 @@
     },
     "solver": {
       "answered": {
-        "count": 152,
+        "count": 214,
         "names": [
           {
             "name": "キノコ",
