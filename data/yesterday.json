@@ -1,54 +1,54 @@
 {
-  "day": "2026年12月28日",
+  "day": "2026年12月29日",
   "total": {
-    "problem": 51,
-    "favorite": 923,
-    "answered": 6498
+    "problem": 56,
+    "favorite": 1080,
+    "answered": 7303
   },
   "count": {
     "favorite": {
-      "problem": 593,
-      "author": 185
+      "problem": 657,
+      "author": 200
     },
     "answered": {
-      "problem": 3893,
-      "author": 426,
-      "solver": 442
+      "problem": 4213,
+      "author": 459,
+      "solver": 440
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 21,
+        "count": 25,
         "names": [
           {
-            "name": "ましゅ by ukulele",
-            "url": "https://puzsq.logicpuzzle.app/share/182583"
+            "name": "へやわけ by ぶすじま",
+            "url": "https://puzsq.logicpuzzle.app/share/182677"
           }
         ]
       },
       "answered": {
-        "count": 83,
+        "count": 80,
         "names": [
           {
             "name": "美術館 by ロべ",
-            "url": "https://puzsq.logicpuzzle.app/share/182617"
+            "url": "https://puzsq.logicpuzzle.app/share/182656"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 88,
+        "count": 43,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "ぶすじま",
+            "url": "https://puzsq.logicpuzzle.app/?author=511"
           }
         ]
       },
       "answered": {
-        "count": 496,
+        "count": 347,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 172,
+        "count": 293,
         "names": [
           {
-            "name": "tarotaro",
-            "url": "https://puzsq.logicpuzzle.app/?author=497"
+            "name": "ミカン小僧",
+            "url": "https://puzsq.logicpuzzle.app/?author=5021"
           }
         ]
       }
