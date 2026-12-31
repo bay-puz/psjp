@@ -1,38 +1,38 @@
 {
-  "day": "2026年12月30日",
+  "day": "2026年12月31日",
   "total": {
-    "problem": 45,
-    "favorite": 869,
-    "answered": 6648
+    "problem": 95,
+    "favorite": 903,
+    "answered": 6573
   },
   "count": {
     "favorite": {
-      "problem": 520,
-      "author": 176
+      "problem": 553,
+      "author": 182
     },
     "answered": {
-      "problem": 3965,
-      "author": 434,
-      "solver": 439
+      "problem": 3999,
+      "author": 442,
+      "solver": 399
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 22,
+        "count": 17,
         "names": [
           {
-            "name": "チョコバナナ by ukulele",
-            "url": "https://puzsq.logicpuzzle.app/share/182698"
+            "name": "∀人∃ＨＥＹＡ by ujimatcha",
+            "url": "https://puzsq.logicpuzzle.app/share/182738"
           }
         ]
       },
       "answered": {
-        "count": 80,
+        "count": 65,
         "names": [
           {
-            "name": "ヤジリン by シャトー",
-            "url": "https://puzsq.logicpuzzle.app/share/182721"
+            "name": "へやわけ by youtoon",
+            "url": "https://puzsq.logicpuzzle.app/share/182769"
           }
         ]
       }
@@ -42,13 +42,13 @@
         "count": 47,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "youtoon",
+            "url": "https://puzsq.logicpuzzle.app/?author=5355"
           }
         ]
       },
       "answered": {
-        "count": 416,
+        "count": 311,
         "names": [
           {
             "name": "anurag",
@@ -59,11 +59,11 @@
     },
     "solver": {
       "answered": {
-        "count": 200,
+        "count": 337,
         "names": [
           {
-            "name": "EKBM",
-            "url": "https://puzsq.logicpuzzle.app/?author=211"
+            "name": "PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/?author=6244"
           }
         ]
       }
