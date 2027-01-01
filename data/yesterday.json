@@ -1,45 +1,49 @@
 {
-  "day": "2026年12月31日",
+  "day": "2027年1月1日",
   "total": {
-    "problem": 95,
-    "favorite": 903,
-    "answered": 6573
+    "problem": 85,
+    "favorite": 1358,
+    "answered": 6979
   },
   "count": {
     "favorite": {
-      "problem": 553,
-      "author": 182
+      "problem": 765,
+      "author": 219
     },
     "answered": {
-      "problem": 3999,
-      "author": 442,
-      "solver": 399
+      "problem": 3386,
+      "author": 422,
+      "solver": 429
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 17,
+        "count": 19,
         "names": [
           {
-            "name": "∀人∃ＨＥＹＡ by ujimatcha",
-            "url": "https://puzsq.logicpuzzle.app/share/182738"
+            "name": "ダブルチョコ by おて",
+            "url": "https://puzsq.logicpuzzle.app/share/182519"
+          },
+          {
+            "name": "へやわけ by ジャンプイコールA",
+            "url": "https://puzsq.logicpuzzle.app/share/182827"
           }
         ]
       },
       "answered": {
-        "count": 65,
+        "count": 76,
         "names": [
           {
-            "name": "へやわけ by youtoon",
-            "url": "https://puzsq.logicpuzzle.app/share/182769"
+            "name": "美術館 by youtoon",
+            "url": "https://puzsq.logicpuzzle.app/share/182710"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 47,
+        "count": 99,
         "names": [
           {
             "name": "youtoon",
@@ -48,22 +52,22 @@
         ]
       },
       "answered": {
-        "count": 311,
+        "count": 502,
         "names": [
           {
-            "name": "anurag",
-            "url": "https://puzsq.logicpuzzle.app/?author=2571"
+            "name": "youtoon",
+            "url": "https://puzsq.logicpuzzle.app/?author=5355"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 337,
+        "count": 293,
         "names": [
           {
-            "name": "PennyLapin",
-            "url": "https://puzsq.logicpuzzle.app/?author=6244"
+            "name": "キノコ",
+            "url": "https://puzsq.logicpuzzle.app/?author=4588"
           }
         ]
       }
