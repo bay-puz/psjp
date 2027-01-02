@@ -1,73 +1,73 @@
 {
-  "day": "2027年1月1日",
+  "day": "2027年1月2日",
   "total": {
-    "problem": 85,
-    "favorite": 1358,
-    "answered": 6979
+    "problem": 66,
+    "favorite": 1268,
+    "answered": 7251
   },
   "count": {
     "favorite": {
-      "problem": 765,
-      "author": 219
+      "problem": 631,
+      "author": 207
     },
     "answered": {
-      "problem": 3386,
-      "author": 422,
-      "solver": 429
+      "problem": 3507,
+      "author": 435,
+      "solver": 427
     }
   },
   "top": {
     "problem": {
       "favorite": {
-        "count": 19,
+        "count": 21,
         "names": [
           {
-            "name": "ダブルチョコ by おて",
-            "url": "https://puzsq.logicpuzzle.app/share/182519"
+            "name": "ヤジリン by たろさ",
+            "url": "https://puzsq.logicpuzzle.app/share/182907"
           },
           {
-            "name": "へやわけ by ジャンプイコールA",
-            "url": "https://puzsq.logicpuzzle.app/share/182827"
+            "name": "美術館 by PennyLapin",
+            "url": "https://puzsq.logicpuzzle.app/share/182946"
           }
         ]
       },
       "answered": {
-        "count": 76,
+        "count": 81,
         "names": [
           {
-            "name": "美術館 by youtoon",
-            "url": "https://puzsq.logicpuzzle.app/share/182710"
+            "name": "ヤジリン by たろさ",
+            "url": "https://puzsq.logicpuzzle.app/share/182907"
           }
         ]
       }
     },
     "author": {
       "favorite": {
-        "count": 99,
+        "count": 116,
         "names": [
           {
-            "name": "youtoon",
-            "url": "https://puzsq.logicpuzzle.app/?author=5355"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       },
       "answered": {
-        "count": 502,
+        "count": 725,
         "names": [
           {
-            "name": "youtoon",
-            "url": "https://puzsq.logicpuzzle.app/?author=5355"
+            "name": "anurag",
+            "url": "https://puzsq.logicpuzzle.app/?author=2571"
           }
         ]
       }
     },
     "solver": {
       "answered": {
-        "count": 293,
+        "count": 184,
         "names": [
           {
-            "name": "キノコ",
-            "url": "https://puzsq.logicpuzzle.app/?author=4588"
+            "name": "siro53",
+            "url": "https://puzsq.logicpuzzle.app/?author=3938"
           }
         ]
       }
